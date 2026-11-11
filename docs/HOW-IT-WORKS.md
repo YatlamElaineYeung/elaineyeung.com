@@ -62,6 +62,7 @@ The main decisions and the reasoning behind each are in the README's **Key desig
 - **Store first, then send.** *Why:* if email delivery fails, the message is still safe and is retried.
 - **The sending service has its own subdomain.** *Why:* even if its key leaked, it couldn't send as my personal professional address.
 - **A person approves every public change and every list update.** *Why:* automation suggests and alerts, and I decide.
+- **Visual effects live in one separate script (`effects.js`).** Dark mode is a night sky (a constellation-style network, stars, the occasional shooting star) and light mode is a day sky (linked sunlight orbs, drifting clouds, the occasional dandelion seed). Headings decode as they scroll into view, and the architecture diagram shows requests flowing between the agent and its tools. *Why:* the effects echo what I build (networks, agents, data in motion), they load from the site itself so the strict content security policy needs no exceptions, and they stay still for visitors who prefer reduced motion.
 
 ## 5. Glossary
 
